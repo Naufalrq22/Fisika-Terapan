@@ -1,24 +1,5 @@
-"""PROYEK FISIKA TERAPAN
-Analisis Perlambatan Gerak Rotasi pada Sistem Fidget Spinner Termodifikasi
-
-Program ini:
-1. Menghitung solusi analitik model torsi hambat M_h = M0 + beta*omega.
-2. Memverifikasi solusi dengan integrasi numerik Runge-Kutta orde 4 (RK4).
-3. Membandingkan model utama dengan model torsi konstan.
-4. Melakukan variasi parameter M0 dan beta (masing-masing tiga nilai).
-5. Menguji konvergensi terhadap beberapa interval waktu.
-6. Mengekspor data CSV, ringkasan TXT, dan skrip Gnuplot (.gp).
-
-CATATAN:
-- Seluruh angka merupakan simulasi berdasarkan parameter sekunder dari
-  Gallitto et al. (2025), bukan pengukuran eksperimen baru kelompok.
-- Grafik dibuat menggunakan GNUPLOT, bukan Matplotlib.
-- Python hanya memerlukan standard library. Gnuplot harus dipasang terpisah.
-
-Cara menjalankan:
-    python fidget_spinner_gnuplot.py
-Kemudian buat grafik dengan Gnuplot (lihat README.txt).
-"""
+"""PROYEK FISIKA TERAPA
+Analisis Perlambatan Gerak Rotasi pada Sistem Fidget Spinner Termodifikasi"""
 
 from __future__ import annotations
 
